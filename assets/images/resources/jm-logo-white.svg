@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 70" width="240" height="70">
+  <!-- Orbit ring outer -->
+  <ellipse cx="38" cy="35" rx="33" ry="33" fill="none" stroke="#D65A31" stroke-width="2"/>
+  <!-- Orbit ring inner diagonal -->
+  <ellipse cx="38" cy="35" rx="33" ry="16" fill="none" stroke="#C89B3C" stroke-width="1.2" transform="rotate(-15 38 35)"/>
+  <!-- JM text -->
+  <text x="38" y="43" font-family="'DM Sans','Arial',sans-serif" font-weight="900" font-size="24" text-anchor="middle" fill="#D65A31">JM</text>
+  <!-- Divider -->
+  <line x1="84" y1="12" x2="84" y2="58" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <!-- Company name top -->
+  <text x="96" y="30" font-family="'DM Sans','Arial',sans-serif" font-weight="700" font-size="14" fill="#FFFFFF" letter-spacing="1.5">JENESIS EVENTS</text>
+  <!-- Ampersand line -->
+  <text x="96" y="46" font-family="'DM Sans','Arial',sans-serif" font-weight="400" font-size="10.5" fill="#C89B3C" letter-spacing="0.8">&amp; MEDIA PVT. LTD.</text>
+</svg>

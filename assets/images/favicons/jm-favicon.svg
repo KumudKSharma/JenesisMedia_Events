@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#1A1A1A"/>
+  <ellipse cx="32" cy="32" rx="28" ry="28" fill="none" stroke="#D65A31" stroke-width="2"/>
+  <ellipse cx="32" cy="32" rx="28" ry="13" fill="none" stroke="#C89B3C" stroke-width="1.5" transform="rotate(-15 32 32)"/>
+  <text x="32" y="40" font-family="'Arial',sans-serif" font-weight="900" font-size="22" text-anchor="middle" fill="#D65A31">JM</text>
+</svg>
